@@ -1,4 +1,3 @@
-```markdown
 # 👨‍💻 About Me
 
 I am a Data Analytics professional with experience in **SQL, Python, Power BI, DAX, and Advanced Excel**.
@@ -167,4 +166,4 @@ I enjoy transforming raw industrial and business data into meaningful insights t
 > "If you fail, never give up because FAIL means 'First Attempt In Learning.'"
 >
 > — Dr. APJ Abdul Kalam
-```
+
