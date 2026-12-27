@@ -153,13 +153,23 @@ I enjoy transforming raw industrial and business data into meaningful insights t
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=shivsagar0803&theme=radical" alt="GitHub Streak Stats"/>
-</p>
+## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shivsagar0803&theme=react-dark&hide_border=true" alt="GitHub Activity Graph"/>
-</p>
+\<table> \<tr> \<td width="50%" align="center"> \<img src="[https://github-readme-stats.vercel.app/api?username=shivsagar0803&show_icons=true&theme=radical&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=shivsagar0803\&show_icons=true\&theme=radical\&hide_border=true\&include_all_commits=true)" width="100%" alt="GitHub Statistics"/> \</td> \<td width="50%" align="center"> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=shivsagar0803&layout=compact&theme=radical&hide_border=true&langs_count=6](https://github-readme-stats.vercel.app/api/top-langs/?username=shivsagar0803\&layout=compact\&theme=radical\&hide_border=true\&langs_count=6)" width="100%" alt="Top Programming Languages"/> \</td> \</tr> \</table>
+
+\<p align="center"> \<img src="[https://streak-stats.demolab.com/?user=shivsagar0803&theme=radical&hide_border=true](https://streak-stats.demolab.com/?user=shivsagar0803\&theme=radical\&hide_border=true)" width="80%" alt="GitHub Contribution Streak"/> \</p>
+
+### 🚀 Portfolio Goals
+
+\<p align="center">
+\<img src="[https://img.shields.io/badge/GitHub_Projects-4_Target-008080?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub_Projects-4_Target-008080?style=for-the-badge\&logo=github)"/>
+\<img src="[https://img.shields.io/badge/SQL_Practice-60_Target-336791?style=for-the-badge](https://img.shields.io/badge/SQL_Practice-60_Target-336791?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Python_Problems-50_Target-3776AB?style=for-the-badge&logo=python](https://img.shields.io/badge/Python_Problems-50_Target-3776AB?style=for-the-badge\&logo=python)"/>
+\<img src="[https://img.shields.io/badge/Pandas_Exercises-25_Target-150458?style=for-the-badge&logo=pandas](https://img.shields.io/badge/Pandas_Exercises-25_Target-150458?style=for-the-badge\&logo=pandas)"/>
+\<img src="[https://img.shields.io/badge/Power_BI_Dashboards-3_Target-F2C811?style=for-the-badge&logo=powerbi](https://img.shields.io/badge/Power_BI_Dashboards-3_Target-F2C811?style=for-the-badge\&logo=powerbi)"/>
+\<img src="[https://img.shields.io/badge/ML_AI_Exercises-25_Target-6A5ACD?style=for-the-badge](https://img.shields.io/badge/ML_AI_Exercises-25_Target-6A5ACD?style=for-the-badge)"/>
+\</p>
+
 
 ---
 
