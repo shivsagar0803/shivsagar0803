@@ -154,9 +154,11 @@ I enjoy transforming raw industrial and business data into meaningful insights t
 ## 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=shivsagar0803&show_icons=true&theme=radical" alt="GitHub Statistics"/>
-<br/>
-<img src="https://streak-stats.demolab.com/?user=shivsagar0803&theme=radical" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com/?user=shivsagar0803&theme=radical" alt="GitHub Streak Stats"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shivsagar0803&theme=react-dark&hide_border=true" alt="GitHub Activity Graph"/>
 </p>
 
 ---
