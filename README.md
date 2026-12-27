@@ -151,15 +151,16 @@ I enjoy transforming raw industrial and business data into meaningful insights t
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 ### 📈 GitHub Overview
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shivsagar0803&show_icons=true&theme=radical&hide_border=true&include_all_commits=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=shivsagar0803&show_icons=true&theme=radical&hide_border=true&include_all_commits=true)
 
 ### 💻 Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shivsagar0803&layout=compact&theme=radical&hide_border=true&langs_count=6)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=shivsagar0803&layout=compact&theme=radical&hide_border=true&langs_count=6)
 
 ### 🔥 Contribution Streak
 
